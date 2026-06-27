@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Waah Sweets & Restaurant</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Raleway:wght@300;400;500;600&family=Great+Vibes&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav><img src="waahlogo.png" class="logo-img reveal">
+        <a class="nav-logo reveal" href="#">Waah Sweets</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#offerings">Offerings</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#party">Party Hall</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#booking" class="nav-cta">Book Now</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleNav()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-ornament">Waah</div>
+        <div class="hero-content">
+            <p class="hero-eyebrow reveal">Est. 2021 · Luxury Sweets & Dining</p>
+            <h1 class="hero-title reveal">Waah Sweets<br>&amp; Restaurant</h1>
+            <p class="hero-subtitle reveal">An Exquisite Culinary Experience</p>
+            <div class="gold-divider reveal"></div>
+            <div class="hero-badge reveal">✦ 4 Years of Pure Indulgence ✦</div>
+            <p class="hero-desc reveal">
+                Where every sweet is a masterpiece and every meal is a memory.
+                Discover the finest traditional sweets, luxurious dining, and world-class event spaces — all under one
+                roof.
+            </p>
+            <div class="hero-btns reveal">
+                <a href="#menu" class="btn-primary">Explore Menu</a>
+                <a href="#booking" class="btn-outline">Book Party Hall</a>
+            </div>
+        </div>
+        <div class="hero-scroll ">
+            <p>Scroll</p>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats">
+        <div class="stats-grid">
+            <div>
+                <div class="stat-num reveal">4+</div>
+                <div class="stat-label reveal">Years of Excellence</div>
+            </div>
+            <div>
+                <div class="stat-num reveal">200+</div>
+                <div class="stat-label reveal">Sweet Varieties</div>
+            </div>
+            <div>
+                <div class="stat-num reveal">500+</div>
+                <div class="stat-label reveal">Events Hosted</div>
+            </div>
+            <div>
+                <div class="stat-num reveal">10K+</div>
+                <div class="stat-label reveal">Happy Guests</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <p class="section-eyebrow reveal">Our Legacy</p>
+        <h2 class="section-title reveal">A Tradition of Taste & Grandeur</h2>
+        <p class="section-lead reveal">For four years, Waah Sweets & Restaurant has redefined luxury dining and mithai
+            craftsmanship in the city.</p>
+        <div class="about-grid">
+            <div class="about-img-wrap">
+                <div class="about-img-placeholder">
+                    <div class="icon reveal">🪔</div>
+                    <p class="reveal">Established 2021</p>
+                </div>
+                <div class="about-img-accent"></div>
+                <div class="about-year-badge">
+                    <strong>4</strong>
+                    <span>Years of<br>Glory</span>
+                </div>
+            </div>
+            <div class="about-text">
+                <h3 class="reveal">Crafted with Passion, Served with Pride</h3>
+                <p class="reveal">Waah Sweets & Restaurant was born from a singular vision: to bring the richness of authentic Indian
+                    sweets together with a truly luxury dining experience. Since 2021, we have been crafting every piece
+                    of mithai and every dish with the finest ingredients and time-honored recipes.</p>
+                <p class="reveal">Our establishment is more than a restaurant — it is a destination. Whether you are here for a quick
+                    box of premium sweets, a leisurely lunch in our elegant dining hall, or a grand celebration in our
+                    party hall, we ensure every visit is extraordinary.</p>
+                <ul class="about-list">
+                    <li class="reveal">Handcrafted premium mithai using authentic recipes</li>
+                    <li class="reveal">Luxury air-conditioned dining hall for family meals</li>
+                    <li class="reveal">Grand party hall for all celebrations</li>
+                    <li class="reveal">Personalized catering and event services</li>
+                    <li class="reveal">Royal ambiance with modern amenities</li>
+                </ul>
+                <a href="#offerings" class="btn-primary reveal" style="margin-top:1.5rem;">Discover More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFERINGS -->
+    <section class="offerings" id="offerings">
+        <p class="section-eyebrow reveal">What We Offer</p>
+        <h2 class="section-title reveal">Luxury at Every Turn</h2>
+        <p class="section-lead reveal">Three distinct spaces, one unforgettable destination.</p>
+        <div class="offerings-grid">
+            <div class="offering-card1 reveal">
+         
+                <h3 class="offering-title reveal">Premium Sweets Shop</h3>
+                <p class="offering-desc reveal">Over 200 varieties of freshly handcrafted Indian mithai — from silky Kaju Katli
+                    to richly layered Barfi, delicate Rasgulla to aromatic Gulab Jamun. Each sweet made daily with pure
+                    ingredients and generations of expertise.</p>
+            </div>
+            <div class="offering-card2 reveal">
+               
+                <h3 class="offering-title reveal">Luxury Restaurant</h3>
+                <p class="offering-desc reveal">An opulent dining hall offering a curated menu of royal Indian cuisine.
+                    Experience fine dining with exquisite plating, premium ingredients, and service that rivals the
+                    finest establishments.</p>
+            </div>
+            <div class="offering-card3 reveal">
+              
+                <h3 class="offering-title reveal">Grand Party Hall</h3>
+                <p class="offering-desc reveal">A magnificent banquet space accommodating up to 300 guests. Ideal for weddings,
+                    receptions, birthdays, corporate events, and all celebrations. Fully equipped with state-of-the-art
+                    sound, lighting, and décor arrangements.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+        <p class="section-eyebrow reveal">Our Specialties</p>
+        <h2 class="section-title reveal">A Taste of Royalty</h2>
+        <p class="section-lead reveal">A curated selection from our extensive menu of sweets and culinary delights.</p>
+        <div class="menu-tabs reveal">
+            <button class="menu-tab active" onclick="showTab('sweets', this)">Sweets</button>
+            <button class="menu-tab" onclick="showTab('meals', this)">Dining</button>
+            <button class="menu-tab" onclick="showTab('snacks', this)">Snacks</button>
+        </div>
+        <div class="menu-grid" id="menu-sweets">
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name reveal">Kaju Katli</div>
+                    <div class="menu-item-desc reveal">Pure cashew, silver vark, premium saffron</div>
+                </div>
+                <div class="menu-item-price reveal">₹800/kg</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name reveal">Badam Halwa</div>
+                    <div class="menu-item-desc reveal">Slow-cooked almonds, pure ghee, rose water</div>
+                </div>
+                <div class="menu-item-price reveal">₹950/kg</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name reveal">Mawa Barfi</div>
+                    <div class="menu-item-desc reveal">Fresh khoya, pistachios, cardamom</div>
+                </div>
+                <div class="menu-item-price reveal">₹700/kg</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name reveal">Rasgulla</div>
+                    <div class="menu-item-desc reveal">Soft chenna, light sugar syrup, fragrant rose</div>
+                </div>
+                <div class="menu-item-price reveal">₹500/kg</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name reveal">Gulab Jamun</div>
+                    <div class="menu-item-desc reveal">Deep fried khoya dumplings, cardamom syrup</div>
+                </div>
+                <div class="menu-item-price reveal">₹480/kg</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name reveal">Pista Roll</div>
+                    <div class="menu-item-desc reveal">Premium pistachios, silver leaf, khoya base</div>
+                </div>
+                <div class="menu-item-price reveal">₹1100/kg</div>
+            </div>
+        </div>
+        <div class="menu-grid" id="menu-meals" style="display:none;">
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Royal Thali</div>
+                    <div class="menu-item-desc">Dal makhani, paneer, rice, roti, dessert</div>
+                </div>
+                <div class="menu-item-price">₹349</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Shahi Paneer</div>
+                    <div class="menu-item-desc">Rich tomato gravy, fresh cream, kashmiri spices</div>
+                </div>
+                <div class="menu-item-price">₹280</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Dal Bukhara</div>
+                    <div class="menu-item-desc">Slow cooked black lentils, butter, cream</div>
+                </div>
+                <div class="menu-item-price">₹240</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Kadhai Sabzi</div>
+                    <div class="menu-item-desc">Seasonal vegetables, house kadhai masala</div>
+                </div>
+                <div class="menu-item-price">₹220</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Butter Naan / Laccha Paratha</div>
+                    <div class="menu-item-desc">Clay oven baked, pure butter</div>
+                </div>
+                <div class="menu-item-price">₹60</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Saffron Kheer</div>
+                    <div class="menu-item-desc">Slow-cooked rice pudding, dry fruits, kesar</div>
+                </div>
+                <div class="menu-item-price">₹120</div>
+            </div>
+        </div>
+        <div class="menu-grid" id="menu-snacks" style="display:none;">
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Raj Kachori</div>
+                    <div class="menu-item-desc">Crispy shell, yogurt, chutneys, sev</div>
+                </div>
+                <div class="menu-item-price">₹80</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Samosa (2 pcs)</div>
+                    <div class="menu-item-desc">Crisp pastry, spiced potato filling</div>
+                </div>
+                <div class="menu-item-price">₹40</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Dahi Bhalla</div>
+                    <div class="menu-item-desc">Soft lentil dumplings, chilled curd, tamarind</div>
+                </div>
+                <div class="menu-item-price">₹90</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Kachori</div>
+                    <div class="menu-item-desc">Flaky pastry, spiced moong dal filling</div>
+                </div>
+                <div class="menu-item-price">₹30</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Matar Chaat</div>
+                    <div class="menu-item-desc">Dried peas, tangy tamarind, green chutney</div>
+                </div>
+                <div class="menu-item-price">₹60</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-left">
+                    <div class="menu-item-name">Bread Pakoda</div>
+                    <div class="menu-item-desc">Stuffed potato, crispy besan batter</div>
+                </div>
+                <div class="menu-item-price">₹50</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTY HALL + BOOKING -->
+    <section class="party-hall" id="party">
+        <p class="section-eyebrow reveal">✦ Celebrate in Style ✦</p>
+        <h2 class="section-title reveal">Grand Party Hall</h2>
+        <p class="section-lead reveal">Make your celebrations unforgettable in our magnificent banquet hall.</p>
+        <div class="party-inner">
+            <div class="party-features">
+                <h3 class="reveal">Why Choose Our Hall?</h3>
+                <div class="party-feature-item reveal">
+                    <div class="party-feature-icon">👑</div>
+                    <div class="party-feature-text"><strong>Capacity up to 300 Guests</strong><span>Spacious,
+                            air-conditioned hall ideal for weddings, receptions, and large gatherings</span></div>
+                </div>
+                <div class="party-feature-item reveal">
+                    <div class="party-feature-icon">🎵</div>
+                    <div class="party-feature-text"><strong>Premium Sound & Lighting</strong><span>State-of-the-art
+                            audio-visual setup and customizable ambiance lighting</span></div>
+                </div>
+                <div class="party-feature-item reveal">
+                    <div class="party-feature-icon">🌸</div>
+                    <div class="party-feature-text"><strong>Décor & Floral Arrangements</strong><span>In-house
+                            decoration team to bring your dream celebration to life</span></div>
+                </div>
+                <div class="party-feature-item reveal">
+                    <div class="party-feature-icon">🍽️</div>
+                    <div class="party-feature-text"><strong>Catering & Custom Menu</strong><span>Curated catering
+                            packages with sweets, snacks, and full meals</span></div>
+                </div>
+                <div class="party-feature-item reveal">
+                    <div class="party-feature-icon">🅿️</div>
+                    <div class="party-feature-text"><strong>Ample Parking</strong><span>Secure parking space for guests
+                            with valet assistance available</span></div>
+                </div>
+                <div class="party-feature-item reveal">
+                    <div class="party-feature-icon">📸</div>
+                    <div class="party-feature-text"><strong>Photo-Ready Spaces</strong><span>Stunning backdrops and
+                            photo zones for your precious memories</span></div>
+                </div>
+            </div>
+            <div class="booking-form" id="booking">
+                <h3 class="reveal">Reserve Your Date</h3>
+                <p class="reveal">Fill the form below — we'll confirm via WhatsApp</p>
+                <div class="form-row">
+                    <div class="form-group reveal"><label>Your Name *</label><input type="text" id="f-name"
+                            placeholder="Full name" /></div>
+                    <div class="form-group reveal"><label>Phone Number *</label><input type="tel" id="f-phone"
+                            placeholder="+91 XXXXX XXXXX" /></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group reveal"><label>Event Date *</label><input type="date" id="f-date" /></div>
+                    <div class="form-group reveal"><label>Event Type *</label>
+                        <select id="f-event">
+                            <option value="">Select Event</option>
+                            <option>Wedding / Reception</option>
+                            <option>Birthday Party</option>
+                            <option>Anniversary</option>
+                            <option>Corporate Event</option>
+                            <option>Engagement</option>
+                            <option>Kitty Party</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group reveal"><label>No. of Guests *</label>
+                        <select id="f-guests">
+                            <option value="">Select Count</option>
+                            <option>Up to 50</option>
+                            <option>50 – 100</option>
+                            <option>100 – 200</option>
+                            <option>200 – 300</option>
+                            <option>300+</option>
+                        </select>
+                    </div>
+                    <div class="form-group reveal"><label>Catering Required?</label>
+                        <select id="f-catering">
+                            <option>Yes, full catering</option>
+                            <option>Yes, sweets & snacks only</option>
+                            <option>No, self-arranged</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group reveal"><label>Special Requirements</label><textarea id="f-msg"
+                        placeholder="Décor preferences, theme, any special requests..."></textarea></div>
+                <button class="form-submit reveal" onclick="submitBooking()">Send Booking Request via WhatsApp ✦</button>
+                <p class="form-note reveal">📲 Your enquiry will open directly on WhatsApp</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+        <p class="section-eyebrow reveal">Visual Tour</p>
+        <h2 class="section-title reveal">A Glimpse Inside Waah</h2>
+        <p class="section-lead reveal">Luxurious spaces, exquisite sweets, and unforgettable celebrations.</p>
+        <div class="gallery-grid">
+            <div class="gallery-item tall reveal">
+                <div class="lable">Party Hall</div>
+               
+            </div>
+            <div class="gallery-item sweetcounter reveal">
+                <div class="lable">Sweet Counter</div>
+                
+            </div>
+            <div class="gallery-item dininghall reveal">
+                <div class="lable">Dining Hall</div>
+               
+            </div>
+            <div class="gallery-item celebrations reveal">
+                <div class="lable">Celebrations</div>
+               
+            </div>
+            <div class="gallery-item ambiance reveal">
+                <div class="lable">Ambiance</div>
+              
+            </div>
+        </div>
+    </section>
+    <!-- VIDEO SECTION -->
+<section class="video-section reveal">
+  <div class="video-section-header reveal">
+    <h2>Our <span>Moments</span></h2>
+    <p>A glimpse into the world of Waah Sweets & Restaurant</p>
+  </div>
+
+  <div class="video-slider-wrapper">
+    <div class="video-track" id="videoTrack">
+
+      <div class="video-card">
+        <video src="waahvdo1.mp4" controls muted loop playsinline></video>
+       
+      </div>
+
+      <div class="video-card">
+        <video src="waahvdo2.mp4" controls muted loop playsinline></video>
+        
+      </div>
+
+      <div class="video-card">
+        <video src="waahvdo3.mp4" controls muted loop playsinline></video>
+       
+      </div>
+
+    </div>
+    
+
+    <!-- Mobile dots -->
+    <div class="video-dots" id="videoDots">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+    </div>
+  </div>
+</section>
+<!-- POSTER SECTION.............. -->
+<section class="poster-section reveal">
+  
+  <h2 class="section-title">We are Famous In</h2>
+
+  <div class="poster-slider-wrapper">
+    <button class="poster-arrow prev" aria-label="Previous">&#8592;</button>
+
+    <div class="poster-track-container">
+      <div class="poster-track" id="posterTrack">
+
+        <div class="poster-slide">
+          <img src="poster1.jpeg" alt="Poster 1" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster2.jpeg" alt="Poster 2" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster3.jpeg" alt="Poster 3" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster4.jpeg" alt="Poster 4" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster5.jpeg" alt="Poster 5" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster6.jpeg" alt="Poster 6" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster7.jpeg" alt="Poster 7" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster8.jpeg" alt="Poster 8" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster9.jpeg" alt="Poster 9" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster10.jpeg" alt="Poster 10" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster11.jpeg" alt="Poster 11" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster12.jpeg" alt="Poster 12" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster13.jpeg" alt="Poster 13" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster14.jpeg" alt="Poster 14" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster15.jpeg" alt="Poster 15" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster16.jpeg" alt="Poster 16" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster17.jpeg" alt="Poster 17" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster18.jpeg" alt="Poster 18" loading="lazy">
+        </div>
+
+        <div class="poster-slide">
+          <img src="poster19.jpeg" alt="Poster 19" loading="lazy">
+        </div>
+
+      </div>
+    </div>
+
+    <button class="poster-arrow next" aria-label="Next">&#8594;</button>
+  </div>
+
+  <div class="poster-dots" id="posterDots"></div>
+</section>
+
+    <!--REVIEWS -->
+    <section class="testimonials" id="testimonials">
+        <p class="section-eyebrow reveal">Guest Experiences</p>
+        <h2 class="section-title reveal">What Our Guests Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <div class="stars reveal">★★★★★</div>
+                <p class="testimonial-text reveal">The Kaju Katli here is simply the best I've ever had. Melt-in-mouth texture
+                    and absolutely pure ingredients. We order exclusively from Waah for all family celebrations.</p>
+                <div class="testimonial-author reveal"><strong>Priya Sharma</strong><span>Regular Customer</span></div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <div class="stars reveal">★★★★★</div>
+                <p class="testimonial-text reveal">We hosted our daughter's wedding reception here. The hall was decorated
+                    beautifully, the food was outstanding, and the team managed everything flawlessly. Truly five-star
+                    experience!</p>
+                <div class="testimonial-author reveal"><strong>Ramesh & Sunita Gupta</strong><span>Wedding Host</span></div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <div class="stars reveal">★★★★★</div>
+                <p class="testimonial-text reveal">The dining ambiance is incredible — feels like a royal palace. The Shahi
+                    Paneer and Royal Thali are must-tries. We visit every Sunday as a family ritual now.</p>
+                <div class="testimonial-author reveal"><strong>Ankit Joshi</strong><span>Food Enthusiast</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <p class="section-eyebrow reveal">Find Us</p>
+        <h2 class="section-title reveal">Come Visit Us</h2>
+        <div class="contact-grid">
+            <div class="contact-item">
+                <div class="contact-icon reveal">📍</div>
+                <h4 class="reveal">Location</h4>
+                <p class="reveal">Waah Sweets & Restaurant<br class="reveal">📍 Ganesh Nagar 17,Niwaru Road,Jhotwara,jaipur <br class="reveal">
+                    📍 NK Tower,near joshi Marg,Bal Vihar,Jhotwara,jaipur, Rajasthan, India</p>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon reveal">📞</div>
+                <h4 class="reveal">Call or WhatsApp</h4><a href="https://wa.me/919460248993"><p class="reveal">+91 94602 48993</p></a>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon reveal">🕐</div>
+                <h4 class="reveal">Opening Hours</h4>
+                <p class="reveal">Every Day<br class="reveal">9:00 AM – 10:00 PM</p>
+            </div>
+        </div>
+        <div style="text-align:center; margin-top:3rem;">
+            <a href="https://wa.me/919460248993" class="btn-primary reveal" target="_blank">💬 Chat on WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <span class="footer-logo reveal">Waah Sweets & Restaurant</span>
+        <p class="footer-tagline reveal">✦ Excellence Since 2021 ✦</p>
+        <p class="footer-copy reveal">© 2025 Waah Sweets & Restaurant. All rights reserved.</p>
+    </footer>
+
+    <!-- SUCCESS MODAL -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal">
+            <div class="modal-icon">✅</div>
+            <h3>Booking Request Sent!</h3>
+            <p>Your party hall enquiry is being opened on WhatsApp. Our team will confirm your booking
+                shortly.<br><br>Thank you for choosing <strong>Waah Sweets & Restaurant</strong>!</p>
+            <button class="modal-close" onclick="closeModal()">Done</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
